@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Tribe | Campus Ambassador Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor"><div class="cursor-dot"></div></div>
+<div class="cursor-ring"></div>
+
+<!-- ════════════════════════════════════════
+     NAV
+════════════════════════════════════════ -->
+<nav>
+  <a href="#home" class="nav-logo">
+    <div class="logo-box">st.</div>
+    <div class="logo-text">Student Tribe <span>Campus Ambassador Portal</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="#home"          class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#roles">Roles</a>
+    <a href="#events">Events</a>
+    <a href="#meetings">Meetings</a>
+    <a href="#colleges">Colleges</a>
+    <a href="#resources">Resources</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="nav-cta">
+    <a href="#contact" class="btn-ghost">Support</a>
+    <a href="#apply"   class="btn-red">Apply Now →</a>
+  </div>
+  <div class="hamburger" onclick="toggleMobileNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#home"       onclick="toggleMobileNav()">Home</a>
+  <a href="#about"      onclick="toggleMobileNav()">About</a>
+  <a href="#benefits"   onclick="toggleMobileNav()">Benefits</a>
+  <a href="#roles"      onclick="toggleMobileNav()">Roles</a>
+  <a href="#events"     onclick="toggleMobileNav()">Events</a>
+  <a href="#meetings"   onclick="toggleMobileNav()">Meetings</a>
+  <a href="#colleges"   onclick="toggleMobileNav()">Colleges</a>
+  <a href="#resources"  onclick="toggleMobileNav()">Resources</a>
+  <a href="#contact"    onclick="toggleMobileNav()">Contact</a>
+  <a href="#apply" class="btn-primary" onclick="toggleMobileNav()">Apply Now →</a>
+</div>
+
+<!-- ════════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section id="home">
+  <div class="hero-mesh"></div>
+  <div class="hero-grid"></div>
+  <canvas id="heroCanvas" style="position:absolute;inset:0;width:100%;height:100%;"></canvas>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <div class="hero-badge">
+    <span class="badge-pulse"></span>
+    Applications Open — Batch 2025
+  </div>
+
+  <h1 class="hero-title">
+    <span class="line">Become a <span class="accent">Student Tribe</span></span>
+    <span class="line">Campus Ambassador</span>
+  </h1>
+
+  <p class="hero-sub">
+    Lead your campus. Build your network. Open doors to internships,
+    full-time jobs, and opportunities across India's largest student community.
+  </p>
+
+  <div class="hero-actions">
+    <a href="#apply"  class="btn-primary">Apply Now <span class="btn-arrow">→</span></a>
+    <a href="#about"  class="btn-outline">Learn More</a>
+    <a href="#events" class="btn-outline">Upcoming Events</a>
+  </div>
+
+  <div class="hero-stats-wrap">
+    <div class="stats-line">
+      <div class="stat">
+        <div class="stat-num"><span class="count-up" data-count="1000" data-suffix="+">1000+</span></div>
+        <div class="stat-label">Colleges</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-num"><span class="count-up" data-count="50" data-suffix="K+">50K+</span></div>
+        <div class="stat-label">Ambassadors</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-num"><span class="count-up" data-count="2">2</span></div>
+        <div class="stat-label">Telugu States</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-num"><span class="count-up" data-count="500" data-suffix="+">500+</span></div>
+        <div class="stat-label">Events Hosted</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     MARQUEE STRIP
+════════════════════════════════════════ -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <!-- duplicated for seamless loop -->
+    <span class="marquee-item"><span class="dot"></span> Applications Open 2025</span>
+    <span class="marquee-item"><span class="dot"></span> HackVizag 2025 — Register Now</span>
+    <span class="marquee-item"><span class="dot"></span> 50K+ Ambassadors Nationwide</span>
+    <span class="marquee-item"><span class="dot"></span> Priority Hiring Access</span>
+    <span class="marquee-item"><span class="dot"></span> Free Training & Workshops</span>
+    <span class="marquee-item"><span class="dot"></span> Certificates & LORs</span>
+    <span class="marquee-item"><span class="dot"></span> TechCorp Drive — May 22</span>
+    <span class="marquee-item"><span class="dot"></span> Monthly Ambassador Rewards</span>
+    <span class="marquee-item"><span class="dot"></span> Applications Open 2025</span>
+    <span class="marquee-item"><span class="dot"></span> HackVizag 2025 — Register Now</span>
+    <span class="marquee-item"><span class="dot"></span> 50K+ Ambassadors Nationwide</span>
+    <span class="marquee-item"><span class="dot"></span> Priority Hiring Access</span>
+    <span class="marquee-item"><span class="dot"></span> Free Training & Workshops</span>
+    <span class="marquee-item"><span class="dot"></span> Certificates & LORs</span>
+    <span class="marquee-item"><span class="dot"></span> TechCorp Drive — May 22</span>
+    <span class="marquee-item"><span class="dot"></span> Monthly Ambassador Rewards</span>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════ -->
+<section id="about">
+  <div class="about-grid">
+
+    <div class="about-visual reveal">
+      <div>
+        <div class="about-pill">🎯 About the Program</div>
+        <div class="about-big-num">India's <span>#1</span></div>
+        <div class="about-mini-label">Student Community in Telugu States</div>
+      </div>
+      <div class="about-cards">
+        <div class="about-card">
+          <div class="about-card-num" data-count="500" data-suffix="+">500+</div>
+          <div class="about-card-label">Active Campuses</div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-num">3</div>
+          <div class="about-card-label">Ambassador Roles</div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-num">100%</div>
+          <div class="about-card-label">Free to Join</div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-num">24/7</div>
+          <div class="about-card-label">Community Access</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-content reveal reveal-delay-1">
+      <div class="section-eyebrow"><span class="eye-line"></span>What We Are</div>
+      <h2 class="section-title">More Than a Program —<br>It's a <span style="color:var(--red)">Movement</span></h2>
+      <p class="section-desc">The Student Tribe Campus Ambassador Program empowers students to become the bridge between their college and thousands of career opportunities across Telangana and Andhra Pradesh.</p>
+      <ul class="about-list">
+        <li>Represent Student Tribe in your college and grow your personal brand as a student leader</li>
+        <li>Gain direct access to internship and job opportunities from partnered companies</li>
+        <li>Organize on-campus events, workshops, and engagement activities that matter</li>
+        <li>Build a professional network with industry leaders and peer ambassadors nationwide</li>
+        <li>Earn recognition, certificates, and performance-based incentives every month</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     BENEFITS
+════════════════════════════════════════ -->
+<section id="benefits" style="background:var(--black)">
+  <div class="section-header center reveal">
+    <div class="section-eyebrow center">Why Join</div>
+    <h2 class="section-title">Benefits That Actually <span style="color:var(--red)">Matter</span></h2>
+    <p class="section-desc">From career opportunities to personal growth — here's what you unlock as a Student Tribe Campus Ambassador.</p>
+  </div>
+  <div class="benefits-grid reveal">
+    <div class="benefit-card"><div class="benefit-icon">💼</div><div class="benefit-title">Internship Opportunities</div><div class="benefit-desc">Priority access to internships at top startups and companies partnered with Student Tribe across both Telugu states.</div></div>
+    <div class="benefit-card"><div class="benefit-icon">🚀</div><div class="benefit-title">Full-Time Job Access</div><div class="benefit-desc">Top-performing ambassadors get direct referrals and early access to full-time roles at our hiring partners.</div></div>
+    <div class="benefit-card"><div class="benefit-icon">🌐</div><div class="benefit-title">Industry Networking</div><div class="benefit-desc">Connect with founders, HR leaders, and professionals at exclusive ambassador-only events and meetups.</div></div>
+    <div class="benefit-card"><div class="benefit-icon">🏆</div><div class="benefit-title">Leadership Development</div><div class="benefit-desc">Lead real projects, manage events, and build skills that no classroom can teach you — with real stakes.</div></div>
+    <div class="benefit-card"><div class="benefit-icon">📜</div><div class="benefit-title">Certificates & LORs</div><div class="benefit-desc">Official certificates from Student Tribe and Letters of Recommendation from industry professionals.</div></div>
+    <div class="benefit-card"><div class="benefit-icon">🎁</div><div class="benefit-title">Performance Rewards</div><div class="benefit-desc">Monthly incentives, swag, and exclusive goodies for ambassadors who hit their milestones and targets.</div></div>
+    <div class="benefit-card"><div class="benefit-icon">🎟️</div><div class="benefit-title">Exclusive Event Access</div><div class="benefit-desc">Free front-row access to workshops, hackathons, and summits — including offline events in your city.</div></div>
+    <div class="benefit-card"><div class="benefit-icon">📱</div><div class="benefit-title">Personal Brand Building</div><div class="benefit-desc">Feature on Student Tribe's social channels, newsletters, and spotlight posts reaching 100K+ students.</div></div>
+    <div class="benefit-card"><div class="benefit-icon">⚡</div><div class="benefit-title">Priority Hiring Drives</div><div class="benefit-desc">First-in-line access to campus hiring drives, placing you ahead of the general applicant pool.</div></div>
+    <div class="benefit-card"><div class="benefit-icon">🎓</div><div class="benefit-title">Free Training</div><div class="benefit-desc">Access exclusive workshops on marketing, leadership, public speaking, and professional growth — at zero cost.</div></div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     ROLES
+════════════════════════════════════════ -->
+<section id="roles" style="background:var(--dark)">
+  <div class="section-header reveal">
+    <div class="section-eyebrow"><span class="eye-line"></span>Ambassador Roles</div>
+    <h2 class="section-title">Choose Your <span style="color:var(--red)">Pathway</span></h2>
+    <p class="section-desc">Three distinct roles — each with unique responsibilities, growth tracks, and opportunities. Pick the one that matches your strength.</p>
+  </div>
+  <div class="roles-grid">
+
+    <div class="role-card reveal">
+      <div class="role-num">ROLE 01</div>
+      <span class="role-icon">🎯</span>
+      <div class="role-name">Campus Lead</div>
+      <div class="role-desc">The captain of your college tribe. Drive the mission on ground, lead the team, and be the face of Student Tribe at your campus.</div>
+      <ul class="role-resp">
+        <li>Promote Student Tribe opportunities across campus</li>
+        <li>Coordinate on-campus drives and workshops</li>
+        <li>Maintain regular communication with core team</li>
+        <li>Build and manage a local ambassador team</li>
+        <li>Track and report monthly performance metrics</li>
+      </ul>
+    </div>
+
+    <div class="role-card featured reveal reveal-delay-1">
+      <div class="role-num">ROLE 02</div>
+      <span class="role-icon">📢</span>
+      <div class="role-name">Brand Guru</div>
+      <div class="role-desc">Master the art of marketing and PR. Be the voice of Student Tribe in your network and shape how students perceive the brand.</div>
+      <ul class="role-resp">
+        <li>Share internship & job opportunities in networks</li>
+        <li>Create compelling promotional content</li>
+        <li>Run social media campaigns for events</li>
+        <li>Recruit students to join the community</li>
+        <li>Drive event registrations through outreach</li>
+      </ul>
+    </div>
+
+    <div class="role-card reveal reveal-delay-2">
+      <div class="role-num">ROLE 03</div>
+      <span class="role-icon">🎬</span>
+      <div class="role-name">Media Lead</div>
+      <div class="role-desc">Create content that defines your campus culture. Document events, tell stories, and make Student Tribe's presence felt online and offline.</div>
+      <ul class="role-resp">
+        <li>Create photo/video content at events</li>
+        <li>Manage college-specific social channels</li>
+        <li>Draft and share post-event summaries</li>
+        <li>Design posters and promotional materials</li>
+        <li>Build and maintain digital community pages</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     EVENTS
+════════════════════════════════════════ -->
+<section id="events" style="background:var(--black)">
+  <div class="section-header reveal">
+    <div class="section-eyebrow"><span class="eye-line"></span>Events</div>
+    <h2 class="section-title">What's <span style="color:var(--red)">Happening</span></h2>
+    <p class="section-desc">From campus workshops to city-wide hackathons — stay ahead of every opportunity.</p>
+  </div>
+  <div class="events-tabs reveal">
+    <button class="tab-btn active" onclick="switchTab(this,'upcoming')">Upcoming</button>
+    <button class="tab-btn"        onclick="switchTab(this,'recent')">Recent</button>
+  </div>
+  <div class="events-grid" id="eventsGrid"></div>
+</section>
+
+<!-- ════════════════════════════════════════
+     MEETINGS
+════════════════════════════════════════ -->
+<section id="meetings" style="background:var(--dark)">
+  <div class="section-header reveal">
+    <div class="section-eyebrow"><span class="eye-line"></span>Monthly Meetings</div>
+    <h2 class="section-title">Stay <span style="color:var(--red)">Connected</span></h2>
+    <p class="section-desc">Monthly online meetups for all ambassadors. Attendance is mandatory — links shared 24 hours prior.</p>
+  </div>
+  <div class="meetings-layout">
+
+    <div class="meetings-main reveal">
+      <div class="meeting-item">
+        <div class="meeting-date-box">
+          <div class="meeting-day">12</div>
+          <div class="meeting-mon">MAY</div>
+        </div>
+        <div class="meeting-info">
+          <h4>Monthly Ambassador Sync — May 2025</h4>
+          <p>All-hands meeting covering May performance, upcoming events, and Q2 targets. Attendance is mandatory.</p>
+          <div class="meeting-tags">
+            <span class="mtag">All Ambassadors</span>
+            <span class="mtag">Google Meet</span>
+            <span class="mtag">7:00 PM</span>
+          </div>
+          <div class="meet-link" onclick="showToast('🔗 Meeting link shared 24 hours prior via WhatsApp')">🟢 Join Google Meet →</div>
+        </div>
+      </div>
+
+      <div class="meeting-item">
+        <div class="meeting-date-box">
+          <div class="meeting-day">18</div>
+          <div class="meeting-mon">MAY</div>
+        </div>
+        <div class="meeting-info">
+          <h4>Brand Guru Special Training Session</h4>
+          <p>Dedicated session for Brand Gurus on content strategy, WhatsApp outreach templates, and conversion metrics.</p>
+          <div class="meeting-tags">
+            <span class="mtag">Brand Guru</span>
+            <span class="mtag">Google Meet</span>
+            <span class="mtag">6:00 PM</span>
+          </div>
+          <div class="meet-link" onclick="showToast('🔗 Meeting link shared 24 hours prior via WhatsApp')">🟢 Join Google Meet →</div>
+        </div>
+      </div>
+
+      <div class="meeting-item">
+        <div class="meeting-date-box" style="background:rgba(255,255,255,0.04);border-color:var(--border)">
+          <div class="meeting-day" style="color:var(--muted)">25</div>
+          <div class="meeting-mon">APR</div>
+        </div>
+        <div class="meeting-info">
+          <h4>April Review & Rewards Ceremony</h4>
+          <p>Monthly review of top performers, certificate distribution, and reward announcements for April.</p>
+          <div class="meeting-tags">
+            <span class="mtag">Completed</span>
+            <span class="mtag">Recording Available</span>
+          </div>
+          <div class="meet-link" style="background:rgba(255,255,255,0.04);border-color:var(--border);color:var(--muted)" onclick="showToast('📹 Recording access coming soon')">📹 View Recording →</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="meetings-side reveal reveal-delay-1">
+      <div class="side-card">
+        <h4>📢 Important Notices</h4>
+        <div class="notice-item"><div class="notice-dot"></div><div class="notice-text"><strong>Attendance is mandatory</strong> for monthly sync meetings. Three absences result in a review.</div></div>
+        <div class="notice-item"><div class="notice-dot"></div><div class="notice-text"><strong>Google Meet links</strong> are sent via WhatsApp group 24 hours before the meeting.</div></div>
+        <div class="notice-item"><div class="notice-dot"></div><div class="notice-text"><strong>Agenda is shared</strong> 48 hours before so you can come prepared with updates.</div></div>
+        <div class="notice-item"><div class="notice-dot"></div><div class="notice-text"><strong>Recordings</strong> are shared with absent ambassadors within 48 hours post-meeting.</div></div>
+      </div>
+      <div class="side-card">
+        <h4>📅 Schedule at a Glance</h4>
+        <div class="notice-item"><div class="notice-dot"></div><div class="notice-text"><strong>All-Hands:</strong> 2nd Sunday of every month, 7 PM</div></div>
+        <div class="notice-item"><div class="notice-dot"></div><div class="notice-text"><strong>Role-Based Calls:</strong> 3rd week of every month</div></div>
+        <div class="notice-item"><div class="notice-dot"></div><div class="notice-text"><strong>Emergency Calls:</strong> Notified 6 hours in advance</div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     COLLEGES
+════════════════════════════════════════ -->
+<section id="colleges" style="background:var(--black)">
+  <div class="section-header reveal">
+    <div class="section-eyebrow"><span class="eye-line"></span>Ambassador Directory</div>
+    <h2 class="section-title">College <span style="color:var(--red)">Leaderboard</span></h2>
+    <p class="section-desc">Top performing colleges and their ambassador teams across Telangana and Andhra Pradesh.</p>
+  </div>
+  <div class="colleges-search reveal">
+    <input type="text" class="search-input" placeholder="🔍  Search by college name or city..." oninput="filterColleges(this.value)">
+  </div>
+  <div class="colleges-table-wrap reveal">
+    <table id="collegesTable">
+      <thead>
+        <tr>
+          <th>Rank</th><th>College</th><th>City</th>
+          <th>Ambassadors</th><th>Status</th><th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="collegesBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     RESOURCES
+════════════════════════════════════════ -->
+<section id="resources" style="background:var(--dark)">
+  <div class="section-header reveal">
+    <div class="section-eyebrow"><span class="eye-line"></span>Resource Hub</div>
+    <h2 class="section-title">Everything You <span style="color:var(--red)">Need</span></h2>
+    <p class="section-desc">Posters, templates, training docs, and tools — all in one place so you never have to search elsewhere.</p>
+  </div>
+  <div class="resources-grid">
+    <div class="resource-card reveal"               onclick="showToast('📦 Downloading poster pack...')">
+      <span class="resource-icon">🖼️</span>
+      <div class="resource-title">Promotional Posters</div>
+      <div class="resource-desc">Ready-to-share posters for events, job drives, and community announcements. Available in multiple sizes.</div>
+      <div class="resource-link">Download Pack →</div>
+    </div>
+    <div class="resource-card reveal reveal-delay-1" onclick="showToast('💬 Opening template library...')">
+      <span class="resource-icon">💬</span>
+      <div class="resource-title">WhatsApp Templates</div>
+      <div class="resource-desc">Pre-written message templates for event promotions, job sharing, and community outreach. Copy and send.</div>
+      <div class="resource-link">View Templates →</div>
+    </div>
+    <div class="resource-card reveal reveal-delay-2" onclick="showToast('📚 Opening training documents...')">
+      <span class="resource-icon">📚</span>
+      <div class="resource-title">Training Documents</div>
+      <div class="resource-desc">Step-by-step guides covering ambassador responsibilities, best practices, and performance tracking.</div>
+      <div class="resource-link">Read Guide →</div>
+    </div>
+    <div class="resource-card reveal"               onclick="showToast('📲 Opening social media kit...')">
+      <span class="resource-icon">📲</span>
+      <div class="resource-title">Social Media Kit</div>
+      <div class="resource-desc">Captions, hashtag sets, story templates, and post ideas for Instagram, LinkedIn, and WhatsApp.</div>
+      <div class="resource-link">Get Kit →</div>
+    </div>
+    <div class="resource-card reveal reveal-delay-1" onclick="showToast('📋 Opening registration links...')">
+      <span class="resource-icon">📋</span>
+      <div class="resource-title">Registration Forms</div>
+      <div class="resource-desc">Direct links to all active event, workshop, and program registration forms. Always up to date.</div>
+      <div class="resource-link">View All Forms →</div>
+    </div>
+    <div class="resource-card reveal reveal-delay-2" onclick="showToast('❓ Opening FAQ section...')">
+      <span class="resource-icon">❓</span>
+      <div class="resource-title">FAQs & Support</div>
+      <div class="resource-desc">Answers to the most common questions about the program, attendance, rewards, and expectations.</div>
+      <div class="resource-link">Read FAQs →</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     ANNOUNCEMENTS
+════════════════════════════════════════ -->
+<section id="announcements" style="background:var(--black)">
+  <div class="section-header reveal">
+    <div class="section-eyebrow"><span class="eye-line"></span>Announcements</div>
+    <h2 class="section-title">Latest <span style="color:var(--red)">Updates</span></h2>
+    <p class="section-desc">Stay informed with the latest news, alerts, and communications from the Student Tribe core team.</p>
+  </div>
+  <div class="ann-grid">
+    <div class="ann-card urgent reveal">
+      <div class="ann-meta"><span class="ann-tag ann-tag-urgent">🔴 Urgent</span><span class="ann-date">May 2, 2025</span></div>
+      <div class="ann-title">May Meeting Rescheduled to May 12th</div>
+      <div class="ann-body">The monthly all-hands meeting originally scheduled for May 8 has been moved to May 12 at 7:00 PM. Please update your calendars. Attendance remains mandatory for all ambassadors.</div>
+    </div>
+    <div class="ann-card reveal reveal-delay-1">
+      <div class="ann-meta"><span class="ann-tag ann-tag-job">💼 Hiring</span><span class="ann-date">Apr 30, 2025</span></div>
+      <div class="ann-title">TechCorp Hyderabad — 50 Internship Openings</div>
+      <div class="ann-body">TechCorp Hyderabad is hiring 50 student interns across engineering, design, and marketing. Applications open exclusively for Student Tribe ambassadors for the first 48 hours.</div>
+    </div>
+    <div class="ann-card reveal">
+      <div class="ann-meta"><span class="ann-tag ann-tag-event">🎉 Event</span><span class="ann-date">Apr 28, 2025</span></div>
+      <div class="ann-title">HackVizag 2025 Registrations Now Open</div>
+      <div class="ann-body">Student Tribe's flagship hackathon HackVizag 2025 is accepting registrations. Ambassadors get priority slots and free team registrations. Deadline: May 20th.</div>
+    </div>
+    <div class="ann-card reveal reveal-delay-1">
+      <div class="ann-meta"><span class="ann-tag ann-tag-update">📢 Update</span><span class="ann-date">Apr 25, 2025</span></div>
+      <div class="ann-title">New Performance Dashboard Launched</div>
+      <div class="ann-body">The updated ambassador performance dashboard is now live. Track your monthly tasks, referrals, and rewards in real-time. Login to your ambassador profile to check your score.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════ -->
+<section id="contact" style="background:var(--dark)">
+  <div class="contact-grid">
+    <div class="reveal">
+      <div class="section-eyebrow"><span class="eye-line"></span>Get in Touch</div>
+      <h2 class="section-title">We're Here to <span style="color:var(--red)">Help</span></h2>
+      <p class="section-desc">Have questions about the program, your performance, or anything else? Reach out through any of these channels.</p>
+      <div class="contact-channels">
+        <a href="#" class="channel" onclick="showToast('💬 Opening WhatsApp...')">
+          <div class="channel-icon">💬</div>
+          <div><div class="channel-name">WhatsApp Support</div><div class="channel-detail">+91 98765 43210 · Mon–Sat, 9 AM – 7 PM</div></div>
+        </a>
+        <a href="#" class="channel" onclick="showToast('📧 Opening email client...')">
+          <div class="channel-icon">📧</div>
+          <div><div class="channel-name">Email Support</div><div class="channel-detail">ambassadors@studenttribe.in</div></div>
+        </a>
+        <a href="#" class="channel" onclick="showToast('🌐 Joining community...')">
+          <div class="channel-icon">🌐</div>
+          <div><div class="channel-name">Community Group</div><div class="channel-detail">Ambassador-only WhatsApp group access</div></div>
+        </a>
+      </div>
+    </div>
+    <div class="contact-form-card reveal reveal-delay-1">
+      <h3>Send a Message</h3>
+      <div class="form-row">
+        <div class="form-field"><label class="form-label">Full Name</label><input type="text" class="form-input" placeholder="Your full name"></div>
+        <div class="form-field"><label class="form-label">College</label><input type="text" class="form-input" placeholder="College name"></div>
+      </div>
+      <div class="form-field"><label class="form-label">Email Address</label><input type="email" class="form-input" placeholder="your@email.com"></div>
+      <div class="form-field">
+        <label class="form-label">Query Type</label>
+        <select class="form-select">
+          <option>Performance & Rewards</option>
+          <option>Event Registration</option>
+          <option>Meeting Access</option>
+          <option>Application Status</option>
+          <option>Technical Support</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-field"><label class="form-label">Message</label><textarea class="form-textarea" placeholder="Describe your query in detail..."></textarea></div>
+      <button class="form-submit" onclick="showToast('✅ Message sent! We\'ll respond within 24 hours.')">Send Message →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     APPLY CTA
+════════════════════════════════════════ -->
+<section id="apply">
+  <div class="apply-mesh"></div>
+  <div class="apply-grid"></div>
+  <div class="apply-content reveal">
+    <div class="section-eyebrow center" style="justify-content:center;margin-bottom:24px">Limited Spots Available</div>
+    <h2>Ready to Lead Your <span style="color:var(--red)">Campus?</span></h2>
+    <p>Join thousands of student ambassadors across Telangana and Andhra Pradesh. Applications for the 2025 batch are open now — limited spots per college.</p>
+    <div class="apply-actions">
+      <a href="#" class="btn-primary" onclick="showToast('🎉 Redirecting to application form...')">Apply for Ambassador <span class="btn-arrow">→</span></a>
+      <a href="#about" class="btn-outline">Know More First</a>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-logo" style="margin-bottom:16px">
+        <div class="logo-box">st.</div>
+        <div class="logo-text">Student Tribe <span>Campus Ambassador Portal</span></div>
+      </div>
+      <p>India's largest student community platform in Telangana and Andhra Pradesh. Empowering the next generation of student leaders.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Program</h5>
+      <a href="#about">About</a>
+      <a href="#benefits">Benefits</a>
+      <a href="#roles">Roles</a>
+      <a href="#apply">Apply Now</a>
+    </div>
+    <div class="footer-col">
+      <h5>Hub</h5>
+      <a href="#events">Events</a>
+      <a href="#meetings">Meetings</a>
+      <a href="#resources">Resources</a>
+      <a href="#announcements">Announcements</a>
+    </div>
+    <div class="footer-col">
+      <h5>Support</h5>
+      <a href="#colleges">Colleges</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#" onclick="showToast('📄 Opening terms...')">Terms & Privacy</a>
+      <a href="#" onclick="showToast('💬 Opening WhatsApp...')">WhatsApp Support</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Student Tribe Network. All rights reserved.</p>
+    <div class="made-in">Made with <span>♥</span> in India</div>
+  </div>
+</footer>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
